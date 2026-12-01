@@ -1046,3 +1046,8 @@
 16:03:30   tracking frame 450 (1.0 frames/s)
 16:04:21   tracking frame 500 (1.0 frames/s)
 16:05:12   tracking frame 550 (1.0 frames/s)
+16:06:04 no calibration: keeper-by-goalmouth rules off (screen edges are not goalmouths)
+16:06:04 clean: removed 754 rows of non-team kits (referee / staff)
+16:06:04 clean: dropped 0 off-pitch, merged 0 duplicates, stitched 5 ids, keepers [] -> B defends left
+16:06:04 clean: players per frame median A 5 / B 4, max A 11 / B 8
+16:06:04 new, RF-DETR: {'observed_per_frame': {'dark': 5.0, 'light': 4.0}, 'shown_per_frame': {'dark': 5.0, 'light': 4.0}, 'tracks': 47, 'median_track_s': {'dark': 2.02, 'light': 2.8}, 'minutes': 11.3, 'filled_rows': 66}
