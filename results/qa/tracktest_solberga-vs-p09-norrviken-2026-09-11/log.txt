@@ -2462,3 +2462,4 @@
 15:06:55 clean: dropped 77 off-pitch, merged 96 duplicates, stitched 13 ids, keepers [] -> A defends left
 15:06:55 clean: players per frame median A 7 / B 8, max A 9 / B 10
 15:06:55 new, RF-DETR: {'observed_per_frame': {'dark': 7.0, 'light': 8.0}, 'shown_per_frame': {'dark': 7.0, 'light': 8.0}, 'tracks': 44, 'median_track_s': {'dark': 2.77, 'light': 3.4}, 'minutes': 12.4, 'filled_rows': 112}
+14:41:10 opencv 4.10.0
