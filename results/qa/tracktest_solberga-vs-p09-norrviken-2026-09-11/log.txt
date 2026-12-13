@@ -2498,3 +2498,7 @@
 13:15:24   tracking frame 50 (0.6 frames/s)
 13:16:43   tracking frame 100 (0.6 frames/s)
 13:18:01   tracking frame 150 (0.6 frames/s)
+13:19:21   tracking frame 200 (0.6 frames/s)
+13:20:40   tracking frame 250 (0.6 frames/s)
+13:21:58   tracking frame 300 (0.6 frames/s)
+13:23:16   tracking frame 350 (0.6 frames/s)
