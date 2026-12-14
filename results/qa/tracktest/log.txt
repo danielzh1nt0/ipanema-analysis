@@ -1396,3 +1396,11 @@
 14:02:28   tracking frame 350 (0.7 frames/s)
 14:03:36   tracking frame 400 (0.7 frames/s)
 14:04:45   tracking frame 450 (0.7 frames/s)
+14:05:55   tracking frame 500 (0.7 frames/s)
+14:07:04   tracking frame 550 (0.7 frames/s)
+14:08:10 clean: 4 people living on or by the lines dropped (bench, coaches, stand)
+14:08:10 clean: keeper (left) from a non-team kit: track 59, 213 frames
+14:08:10 clean: removed 2792 rows of non-team kits (referee / staff)
+14:08:10 clean: dropped 1965 off-pitch, merged 12 duplicates, stitched 15 ids, keepers [] -> A defends left
+14:08:10 clean: players per frame median A 7 / B 7, max A 9 / B 9
+14:08:10 new, RF-DETR: {'observed_per_frame': {'dark': 7.0, 'light': 7.0}, 'shown_per_frame': {'dark': 8.0, 'light': 7.0}, 'tracks': 35, 'median_track_s': {'dark': 7.82, 'light': 9.38}, 'minutes': 15.0, 'filled_rows': 124}
