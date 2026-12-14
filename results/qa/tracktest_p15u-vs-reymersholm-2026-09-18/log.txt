@@ -1327,3 +1327,17 @@
 13:22:28 clean: players per frame median A 5 / B 4, max A 11 / B 8
 13:22:28 new, RF-DETR: {'observed_per_frame': {'dark': 5.0, 'light': 4.0}, 'shown_per_frame': {'dark': 5.0, 'light': 4.0}, 'tracks': 47, 'median_track_s': {'dark': 2.02, 'light': 2.8}, 'minutes': 9.7, 'filled_rows': 66}
 13:53:19 opencv 4.10.0
+13:53:21 clip streamed (3473 MB)
+13:53:22 clip .dev/p15u-vs-reymersholm-2026-09-18/video.mp4: 178424 frames @ 29.97
+13:53:30 no calibration for this ground: positions are screen positions (checks detection, kits, tracking only)
+13:54:12 kits: grass test keeps only 92 of 533 people (shade spread 1.6) -> pitch-edge test instead
+13:54:18 kits: per-player classifier from 385 on-pitch people, 1 of 15 runs kept
+13:54:22 kits: learned from 438 people (95 off the pitch left out), group sizes [143, 135, 110, 50], light frame (shade spread 1.6), default fit leaves out a group at 1.98 x the team gap, far pair moves a team by 41.3, reading far/mean (neither-share tried: {'default/default': 0.315, 'far/mean': 0.121})
+13:54:22 off-pitch people dropped by the pitch-edge test: yes
+13:54:25   tracking frame 0
+13:55:09   tracking frame 50 (1.1 frames/s)
+13:55:52   tracking frame 100 (1.1 frames/s)
+13:56:38   tracking frame 150 (1.1 frames/s)
+13:57:22   tracking frame 200 (1.1 frames/s)
+13:58:09   tracking frame 250 (1.1 frames/s)
+13:58:56   tracking frame 300 (1.1 frames/s)
