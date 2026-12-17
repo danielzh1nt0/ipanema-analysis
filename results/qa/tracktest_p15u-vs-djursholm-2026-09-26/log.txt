@@ -1408,3 +1408,16 @@
 11:51:15 clean: players per frame median A 8 / B 8, max A 10 / B 12
 11:51:15 new, RF-DETR: {'observed_per_frame': {'dark': 8.0, 'light': 8.0}, 'shown_per_frame': {'dark': 8.0, 'light': 8.0}, 'tracks': 40, 'median_track_s': {'dark': 13.41, 'light': 1.63}, 'minutes': 9.4, 'filled_rows': 179}
 05:40:08 opencv 4.10.0
+05:40:10 clip streamed (4086 MB)
+05:40:10 clip r2.dev/p15u-vs-djursholm-2026-09-26/video.mp4: 214108 frames @ 29.97
+05:40:17 no calibration for this ground: positions are screen positions (checks detection, kits, tracking only)
+05:41:08 kits: per-player classifier from 608 on-pitch people, 0 of 15 runs kept -> colour only
+05:41:08 kits: learned from 898 people (136 off the pitch left out), group sizes [306, 286, 275, 31], light frame (shade spread 1.4), default fit leaves out a group at 0.70 x the team gap, far pair moves a team by 0.0
+05:41:08 off-pitch people dropped by the pitch-edge test: yes
+05:41:12   tracking frame 0
+05:41:55   tracking frame 50 (1.1 frames/s)
+05:42:38   tracking frame 100 (1.1 frames/s)
+05:43:23   tracking frame 150 (1.1 frames/s)
+05:44:08   tracking frame 200 (1.1 frames/s)
+05:44:54   tracking frame 250 (1.1 frames/s)
+05:45:40   tracking frame 300 (1.1 frames/s)
