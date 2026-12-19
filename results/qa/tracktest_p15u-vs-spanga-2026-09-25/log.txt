@@ -1371,3 +1371,14 @@
 05:22:26 clean: players per frame median A 8 / B 7, max A 13 / B 11
 05:22:26 new, RF-DETR: {'observed_per_frame': {'dark': 8.0, 'light': 7.0}, 'shown_per_frame': {'dark': 8.0, 'light': 7.0}, 'tracks': 55, 'median_track_s': {'dark': 3.52, 'light': 4.8}, 'minutes': 16.9, 'filled_rows': 50}
 04:57:06 opencv 4.10.0
+04:57:09 clip streamed (3280 MB)
+04:57:09 clip 0c.r2.dev/p15u-vs-spanga-2026-09-25/video.mp4: 168597 frames @ 29.97
+04:57:16 no calibration for this ground: positions are screen positions (checks detection, kits, tracking only)
+04:58:23 kits: per-player classifier from 547 on-pitch people, 0 of 15 runs kept -> colour only
+04:58:23 kits: learned from 307 people (376 off the pitch left out), group sizes [106, 72, 67, 62], light frame (shade spread 1.8), default fit leaves out a group at 1.97 x the team gap, far pair moves a team by 37.3, reading far/mean (neither-share tried: {'default/default': 0.365, 'far/mean': 0.023})
+04:58:23 off-pitch people dropped by the pitch-edge test: yes
+04:58:28   tracking frame 0
+04:59:36   tracking frame 50 (0.7 frames/s)
+05:00:45   tracking frame 100 (0.7 frames/s)
+05:01:54   tracking frame 150 (0.7 frames/s)
+05:03:03   tracking frame 200 (0.7 frames/s)
